@@ -1,0 +1,5 @@
+step,rows,heart_attack_cases,note
+0. Extended silver (all respondents),445132,25108,
+1. Drop rows with no usable outcome,442067,25108,outcome Unknown / Not asked
+2. Drop exact duplicate rows,442067,25108,no respondent ID
+3. Split + training-median imputation (gold),442067,25108,hash split; Imputer fit on train

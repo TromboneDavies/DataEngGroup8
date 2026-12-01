@@ -1,1 +1,6 @@
 .ipynb_checkpoints/
+data/*
+!data/reports/
+*.XPT*
+*.zip
+*.parquet
