@@ -1,0 +1,4 @@
+step,rows,heart_disease_cases,note
+0. Raw survey,445132,39751,
+1. Drop rows with a missing value (any column),339264,30256,complete-case
+"2. Stratified 80/20 split, outlier caps, features, weights",339264,30256,caps and weights fit on train only

@@ -1,0 +1,73 @@
+{
+  "target": "HeartDisease",
+  "label": "label",
+  "weight": "weight",
+  "split": "split",
+  "feature_sets": {
+    "base": {
+      "categorical": [
+        "Smoking",
+        "AlcoholDrinking",
+        "Stroke",
+        "DiffWalking",
+        "Sex",
+        "AgeCategory",
+        "Race",
+        "Diabetic",
+        "PhysicalActivity",
+        "GenHealth",
+        "Asthma",
+        "KidneyDisease",
+        "SkinCancer"
+      ],
+      "numeric": [
+        "BMI",
+        "PhysicalHealth",
+        "MentalHealth",
+        "SleepTime"
+      ]
+    },
+    "extended": {
+      "categorical": [
+        "Smoking",
+        "AlcoholDrinking",
+        "Stroke",
+        "DiffWalking",
+        "Sex",
+        "AgeCategory",
+        "Race",
+        "Diabetic",
+        "PhysicalActivity",
+        "GenHealth",
+        "Asthma",
+        "KidneyDisease",
+        "SkinCancer",
+        "BMICategory"
+      ],
+      "numeric": [
+        "BMI",
+        "PhysicalHealth",
+        "MentalHealth",
+        "SleepTime",
+        "AgeYears",
+        "ChronicConditionCount",
+        "PoorHealthDays"
+      ]
+    }
+  },
+  "reference_levels": {
+    "Smoking": "No",
+    "AlcoholDrinking": "No",
+    "Stroke": "No",
+    "DiffWalking": "No",
+    "Sex": "Female",
+    "AgeCategory": "65-69",
+    "Race": "White",
+    "Diabetic": "No",
+    "PhysicalActivity": "Yes",
+    "GenHealth": "Very good",
+    "Asthma": "No",
+    "KidneyDisease": "No",
+    "SkinCancer": "No"
+  }
+}
