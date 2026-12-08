@@ -1,0 +1,7 @@
+test set,comparison,z,p-value
+women,Male model vs. Female model,6.412413943849951,1.4323328186631438e-10
+women,Male model vs. Mixed model,6.289179995980987,3.1914725610975094e-10
+women,Female model vs. Mixed model,-3.5218938656633183,0.0004284756487179784
+men,Male model vs. Female model,-0.27314506795108545,0.7847417041990011
+men,Male model vs. Mixed model,2.5284396933771576,0.011457076748665748
+men,Female model vs. Mixed model,2.9933083660159516,0.0027597075801719666
